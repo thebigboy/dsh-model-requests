@@ -1,0 +1,4 @@
+- insert:
+    - id: harness-model-requests
+      name: '@local/harness-model-requests'
+      config: {}

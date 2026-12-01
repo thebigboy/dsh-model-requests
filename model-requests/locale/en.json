@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model requests",
+    "description": "Inspect and copy the input and output of model calls in a conversation tab."
+  }
+}
