@@ -1,0 +1,33 @@
+{
+  "name": "@local/harness-model-requests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Inspect model inputs and outputs in DeepSeek Harness",
+  "exports": {
+    ".": "./model-requests/index.js",
+    "./client": "./model-requests/client.js",
+    "./locale/*.json": "./model-requests/locale/*.json",
+    "./icon": "./model-requests/icon.png"
+  },
+  "files": [
+    "model-requests/index.js",
+    "model-requests/client.js",
+    "model-requests/cordis.patch.yml",
+    "model-requests/locale/*.json",
+    "model-requests/icon.png",
+    "model-requests/THIRD_PARTY_NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./model-requests/cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

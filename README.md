@@ -7,14 +7,29 @@
 ## 平台兼容性
 
 - **macOS**：已在 DeepSeek Harness 桌面版 `0.2.2-rc.1` 验证。
-- **Windows**：官方桌面版也使用同一套插件管理器。本插件使用 Harness 的 Web 客户端和会话接口，无原生依赖，预计可按下方步骤安装。Windows 尚未实机验证。 [官方客户端下载](https://www.deepseek.com/zh/download/) · [官方桌面版文档](https://github.com/deepseek-ai/deepseek-harness/tree/master/apps/desktop)
+- **Windows**：已在 DeepSeek Harness 桌面版实测本地安装、启用和查看模型请求。 [Windows 实测截图](#windows-实测截图)
 
 ## 安装
 
-1. 在 GitHub 点击 **Code → Download ZIP**，解压到一个会长期保留的目录。
-2. 打开 DeepSeek Harness，进入 **插件 → 添加插件 → 安装第三方插件**。
-3. 输入解压后的 `model-requests` 子目录的绝对路径。该目录应包含 `package.json`。Windows 路径示例为 `C:\dsh-plugins\dsh-model-requests-main\model-requests`。
-4. 安装并启用后，打开已有会话，点击「轨迹」右侧的 **模型请求** 页签。
+打开 DeepSeek Harness，进入 **插件 → 添加插件 → 安装第三方插件**，任选一种方式：
+
+- **从 GitHub 安装**：能访问 GitHub 时，直接将项目地址 `https://github.com/thebigboy/dsh-model-requests` 粘贴到安装框，点击 **安装**。
+- **从本地目录安装**：下载 GitHub ZIP 或取得仓库副本，解压后保留在固定目录。将包含 `package.json` 的 `model-requests` 子目录的绝对路径粘贴到安装框，点击 **安装**。Windows 路径示例为 `C:\dsh-plugins\dsh-model-requests-main\model-requests`。
+
+安装完成后点击 **立即启用**，打开已有会话，在顶部选择 **模型请求**。
+
+### Windows 实测截图
+
+<details>
+<summary>展开查看安装、启用和使用界面</summary>
+
+![Windows 添加插件窗口，输入本地插件目录](docs/images/windows-2.PNG)
+
+![Windows 插件安装成功，显示立即启用按钮](docs/images/windows-3.PNG)
+
+![Windows 模型请求页签，显示输入 JSON 树和新增节点](docs/images/windows-4.PNG)
+
+</details>
 
 ## 使用
 
