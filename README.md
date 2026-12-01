@@ -1,12 +1,19 @@
 # DeepSeek Harness 模型请求
 
-一个本地 Cordis 插件，在 DeepSeek Harness 的「轨迹」右侧添加「模型请求」页签。已在 macOS 桌面版 `0.2.2-rc.1` 验证。
+一个本地 Cordis 插件，在 DeepSeek Harness 的「轨迹」右侧添加「模型请求」页签。
+
+![模型请求页签、输入与输出 JSON、Token 与费用，以及输入新增节点高亮](docs/images/model-requests.png)
+
+## 平台兼容性
+
+- **macOS**：已在 DeepSeek Harness 桌面版 `0.2.2-rc.1` 验证。
+- **Windows**：官方桌面版也使用同一套插件管理器。本插件使用 Harness 的 Web 客户端和会话接口，无原生依赖，预计可按下方步骤安装。Windows 尚未实机验证。 [官方客户端下载](https://www.deepseek.com/zh/download/) · [官方桌面版文档](https://github.com/deepseek-ai/deepseek-harness/tree/master/apps/desktop)
 
 ## 安装
 
 1. 在 GitHub 点击 **Code → Download ZIP**，解压到一个会长期保留的目录。
 2. 打开 DeepSeek Harness，进入 **插件 → 添加插件 → 安装第三方插件**。
-3. 输入解压后的 `model-requests` 子目录的绝对路径。该目录应包含 `package.json`。
+3. 输入解压后的 `model-requests` 子目录的绝对路径。该目录应包含 `package.json`。Windows 路径示例为 `C:\dsh-plugins\dsh-model-requests-main\model-requests`。
 4. 安装并启用后，打开已有会话，点击「轨迹」右侧的 **模型请求** 页签。
 
 ## 使用
